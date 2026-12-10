@@ -17,6 +17,8 @@ import manufacture2 from "../../assets/manufacture2.jpeg";
 import { useState } from "react";
 import Header from "../../Components/Common Components/Header";
 import Footer from "../../Components/Common Components/Footer";
+import AOS from "aos";
+import { useEffect } from "react";
 
 export default function Gallery() {
   const [filter, setFilter] = useState("All");
@@ -104,11 +106,15 @@ export default function Gallery() {
     "Manufacture",
   ];
 
+  useEffect(() => {
+    AOS.refresh();
+  }, [filteredImages]);
+
   return (
     <div class="bg-[#353535] min-h-screen">
       <Header />
       <div class="py-30 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="mt-12 mb-16 text-center flex flex-col md:flex-row justify-center items-center gap-4">
+        <div class="mt-12 mb-16 text-center flex flex-col md:flex-row justify-center  items-center gap-4">
           {filters.map((item) => (
             <button
               key={item}
@@ -132,7 +138,7 @@ export default function Gallery() {
               src={image.src}
               alt={`${image.category} ${index + 1}`}
               class="h-64 w-70 object-cover rounded-lg shadow-md mx-auto"
-              data-aos="fade-down"
+              data-aos="fade-in"
             />
           ))}
         </div>

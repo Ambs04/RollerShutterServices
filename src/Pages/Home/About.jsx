@@ -12,7 +12,7 @@ export default function About() {
               data-aos="fade-in"
             />
           </div>
-          <div class="text-[#e0e1e6] text-sm sm:text-lg font-medium flex flex-col gap-4 tracking-wide max-w-3xl   ">
+          <div class="text-[#e0e1e6] text-sm sm:text-lg font-medium flex flex-col gap-8 tracking-wide max-w-3xl mt-10  ">
             <p
               data-aos="fade-right"
               class="font-semibold text-2xl md:text-left text-center text-[#f2b90f]"

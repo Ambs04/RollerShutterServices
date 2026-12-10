@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import landingLogo from "../../assets/RSSLanding.png";
+import landingLogo from "../../assets/loading.jpg";
 
 export default function LoadingPage() {
   const [isRolledUp, setIsRolledUp] = useState(false);

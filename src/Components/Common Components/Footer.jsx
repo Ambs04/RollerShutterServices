@@ -1,6 +1,6 @@
-//import logo from "../../assets/logo.png";
-import logo from "../../assets/RSS-LOGOS-BLACK-YELLOW.svg";
+import logo from "../../assets/logo_svg.png";
 import { Link } from "react-router-dom";
+import years from "../../assets/25years.png";
 
 export default function Footer() {
   const currentDate = new Date().getFullYear();
@@ -12,14 +12,16 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-[1.5fr_0.75fr_1fr]">
           {/* Brand */}
           <div className="max-w-md">
-            <Link to="/" className="inline-block">
-              <img
-                src={logo}
-                alt="Roller Shutter Services Logo"
-                className="h-16 w-auto object-contain"
-              />
-            </Link>
-
+            <div class="flex flex-row gap-4 items-center">
+              <Link to="/" className="inline-block bg-transparent  ">
+                <img
+                  src={logo}
+                  alt="Roller Shutter Services Logo"
+                  className="h-20 w-auto object-contain bg-transparent "
+                />
+              </Link>
+              <img src={years} class="w-12 h-12s " />
+            </div>
             <p className="mt-6 max-w-md text-sm leading-7 text-[#E0E1E6]/60">
               A family-owned business providing professional roller shutter
               solutions throughout Cape Town. From manufacturing and
@@ -27,12 +29,11 @@ export default function Footer() {
               solutions built to last.
             </p>
 
-            {/* Small brand accent */}
             <div className="mt-7 flex items-center gap-3">
-              <span className="h-[2px] w-10 bg-[#F22233]" />
-              <span className="text-sm font-medium italic text-[#F2B90F]">
+              <span className="h-[2px] w-25 bg-[#F22233]" />
+              {/*<span className="text-sm font-medium italic text-[#F2B90F]">
                 We keep you rolling.
-              </span>
+              </span>*/}
             </div>
           </div>
 
@@ -73,10 +74,10 @@ export default function Footer() {
 
                 <li>
                   <Link
-                    to="/blinds"
+                    to="/values"
                     className="transition-colors hover:text-[#F2B90F]"
                   >
-                    Blinds
+                    Values
                   </Link>
                 </li>
 
@@ -105,20 +106,23 @@ export default function Footer() {
                   Phone
                 </p>
 
-                <p>
+                {/*<p>
                   <a
                     href="tel:+27718813320"
                     className="text-[#E0E1E6]/70 transition-colors hover:text-white"
                   >
                     (+27) 71 881 3320
                   </a>
-                </p>
+                </p>*/}
                 <p>
                   <a
                     href="tel:+27791836737"
                     className="text-[#E0E1E6]/70 transition-colors hover:text-white"
                   >
                     (+27) 79 183 6737
+                  </a>
+                  <a href="tel:+27760614550">
+                    <p class="leading-6 text-[#E0E1E6]/70">(+27) 76 061 4550</p>
                   </a>
                 </p>
               </div>

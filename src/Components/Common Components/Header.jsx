@@ -1,5 +1,4 @@
-//import logo from "../../assets/logo.png";
-import logo from "../../assets/RSS-LOGOS-BLACK-YELLOW.svg";
+import logo from "../../assets/logo_svg.png";
 import { useState } from "react";
 import WindowSize from "../../Helper Functions/WindowSize";
 import BurgerMenu from "../Module Components/BurgerMenu";
@@ -23,7 +22,7 @@ border-b border-white/5"
             <div class="flex flex-row items-center justify-between">
               <div class="flex flex-row items-center gap-2">
                 <Link to="/">
-                  <img src={logo} class="w-14 h-14" />
+                  <img src={logo} class="w-30 h-16 object-contain" />
                 </Link>
               </div>
 
@@ -43,10 +42,10 @@ border-b border-white/5"
                     Services
                   </Link>
                   <Link
-                    to="/blinds"
+                    to="/values"
                     class="hover:text-[#F2B90F] hover:text-lg hover:font-semibold"
                   >
-                    Blinds
+                    Values
                   </Link>
                   <Link
                     to="/gallery"

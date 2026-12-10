@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./Pages/Home/Home";
 import Layout from "./Components/Module Components/Layout";
 import Services from "./Pages/Services/Services";
-import Blinds from "./Pages/Blinds/Blinds";
+//import Blinds from "./Pages/Blinds/Blinds";
 import Gallery from "./Pages/Gallery/Gallery";
 import Contact from "./Pages/Contact/Contact";
 import ScrollToTop from "./Helper Functions/ScrollToTop";
@@ -11,6 +11,7 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
 import LoadingPage from "./Components/Common Components/LoadingPage";
+import Values from "./Pages/Values/Values";
 
 function App() {
   useEffect(() => {
@@ -30,7 +31,7 @@ function App() {
           <Route path="/" element={<Layout />}>
             <Route index element={<Home />} />
             <Route path="/services" element={<Services />} />
-            <Route path="/blinds" element={<Blinds />} />
+            <Route path="/values" element={<Values />} />
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/contact" element={<Contact />} />
           </Route>

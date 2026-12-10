@@ -148,11 +148,12 @@ export default function Contact() {
                   <span class="mb-1 text-xs uppercase tracking-widest text-[#F2B90F]">
                     Phone
                   </span>
-                  <a href="tel:+27718813320">
-                    <p class="leading-6 text-[#E0E1E6]/70">(+27) 71 881 3320</p>
-                  </a>
+
                   <a href="tel:+27791836737">
                     <p class="leading-6 text-[#E0E1E6]/70">(+27) 79 183 6737</p>
+                  </a>
+                  <a href="tel:+27760614550">
+                    <p class="leading-6 text-[#E0E1E6]/70">(+27) 76 061 4550</p>
                   </a>
                 </div>
 

@@ -3,7 +3,7 @@ import installDoors from "../../assets/install_doors.png";
 import manufactureDoors from "../../assets/manufacture_doors.png";
 import shutterRepairs from "../../assets/shutter_repairs.png";
 import stripCurtains from "../../assets/strip_curtains.png";
-import windowShutters from "../../assets/window_shutters.png";
+//import windowShutters from "../../assets/window_shutters.png";
 import Header from "../../Components/Common Components/Header";
 import Footer from "../../Components/Common Components/Footer";
 import { Link } from "react-router-dom";
@@ -39,12 +39,12 @@ export default function Services() {
       description:
         "Efficient conveyor belt installation tailored to your requirements.",
     },
-    {
+    /*{
       img: windowShutters,
       title: "Installation of Window Shutters",
       description:
         "Expert installation of stylish and functional window shutters for your home.",
-    },
+    },*/
   ];
 
   return (
@@ -81,9 +81,9 @@ export default function Services() {
           ))}
         </div>
         <div class="mt-16 text-center">
-          <Link to="/blinds">
+          <Link to="/values">
             <button class="bg-[#F2B90F] hover:bg-[#A68626] py-4 px-3 rounded-xl font-semibold hover:text-[#e0e1e6]">
-              VIEW OUR BLINDS RANGE
+              VIEW OUR CORE VALUES
             </button>
           </Link>
         </div>

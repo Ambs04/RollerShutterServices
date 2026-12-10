@@ -1,5 +1,4 @@
-//import logo from "../../assets/logo.png";
-import logo from "../../assets/RSS-LOGOS-BLACK-YELLOW.svg";
+import logo from "../../assets/logo_svg.png";
 import { Link } from "react-router-dom";
 
 export default function BurgerMenu({ setMenuActive }) {
@@ -34,8 +33,8 @@ export default function BurgerMenu({ setMenuActive }) {
             </div>
 
             <div class="hover:text-[#F2B90F]  hover:font-semibold">
-              <Link to="/blinds" onClick={() => setMenuActive(false)}>
-                Blinds
+              <Link to="/values" onClick={() => setMenuActive(false)}>
+                Values
               </Link>
             </div>
 
